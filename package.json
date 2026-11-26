@@ -1,0 +1,1 @@
+{"name":"sierras-del-sol-netlify","private":true,"version":"1.0.0","type":"module","engines":{"node":">=22"},"dependencies":{"@netlify/database":"2.0.1"},"scripts":{"build":"node scripts/build.mjs","test":"node --test"}}
